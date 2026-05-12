@@ -1,0 +1,10 @@
+target
+frontend/node_modules
+frontend/dist
+frontend/*.tsbuildinfo
+.git
+.idea
+.vscode
+*.iml
+*.log
+.DS_Store

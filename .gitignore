@@ -1,0 +1,12 @@
+target/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/*.d.ts
+frontend/vite.config.js
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+.env
